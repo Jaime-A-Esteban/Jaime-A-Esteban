@@ -1,4 +1,4 @@
-<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/13d73e30-a0f3-402c-b9f0-78c8fc840200" />
+<img width="1280" height="640" alt="banner_github_1280x640" src="https://github.com/user-attachments/assets/040d4ac0-53e2-468f-a3d2-067e1f910943" />
 
 # ¡Hola! Soy Jaime 👋
 <p align="center">
