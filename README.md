@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡Hola! Soy el Jaime 👋
 
-<!--
-**Jaime-A-Esteban/Jaime-A-Esteban** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Profesor de Formación Profesional DAW/DAM
 
-Here are some ideas to get you started:
+💻 Desarrollo Web:
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐧 Linux Enthusiast
+
+📚 Actualmente creando material didáctico para DAW
