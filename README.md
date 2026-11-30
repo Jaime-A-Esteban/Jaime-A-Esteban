@@ -17,6 +17,6 @@ Actualmente desarrollo material didáctico y prácticas relacionadas con:
 ## 💻 Tecnologías
 
 <p align="center">
-  <img src=["https://skillicons.dev/icons?i=linux,bash,html,css,js,php,mysql,git,github,vscodium,py,arduino,c,cpp,java,p5js,raspberrypi,sublime,ubuntu,unreal]" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,html,css,js,php,mysql,git,github,vscodium,py,arduino,c,cpp,java,p5js,raspberrypi,sublime,ubuntu,unreal" />
 </p>
 
